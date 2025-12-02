@@ -1,0 +1,440 @@
+body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    background-color: #0e1823;
+    position: relative;
+}
+button{
+    font-family: inherit;
+    border: none;
+    cursor: pointer;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+}
+ul,ol{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+img{
+    display: block;
+    height: auto;
+}
+.container {
+    max-width: 1340px;
+    
+}
+.page-header {
+    background-color: #fbfbfb;
+    border: 1px solid #fbfbfb;
+    border-radius: 8px;
+    width: 1240px;
+    margin: 0 auto;
+    padding: 4px 30px;
+    margin-bottom: 155px;
+}
+.page-header-logo{
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: -0.03em;
+    color: #1b414b;
+}
+
+.page-header .container {
+    display: flex;
+    align-items: center;
+
+}
+
+.header-page-nav {
+    display: flex;
+    gap: 375px;
+    align-items: center;
+
+}
+
+.header-page-nav-list {
+   display: flex;
+   gap: 4px;
+   margin-right: 362px;
+}
+
+.nav-list-item {}
+
+.nav-list-link {
+    background: rgba(27, 65, 75, 0.5);
+    border-radius: 8px;
+    padding: 15px 25px 15px 24px;
+    display: block;
+    font-weight: 400;
+        font-size: 9px;
+        line-height: 1.3;
+        text-transform: uppercase;
+        text-align: center;
+        color: #fbfbfb;
+        margin-left: auto;
+
+}
+.nav-list-link:hover,
+.nav-list-link:focus{
+    background: #1b414b;
+}
+
+.current {}
+
+.page-header-social-list {
+    display: flex;
+    gap: 10px;
+}
+
+.social-list-item {
+    width: 24px;
+    height: 24px;
+    gap: 8px;
+}
+.icon {
+    fill: #1b414b;
+  
+}
+
+.social-link {
+    background-color: #fff;
+    color: #fbfbfb;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.social-link:hover,
+.social-link:focus{
+    background-color: #062730;
+}
+.hero-image {
+    background-image: url(../images/image_1.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.page-hero {
+    padding-top: 155px;
+    padding-bottom: 180px;
+}
+.hero-title {
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #fbfbfb;
+    margin-bottom: 24px;
+}
+.hero-text {
+    line-height: 1.4;
+    text-align: center;
+    color: rgba(251, 251, 251, 0.7);
+    font-weight: 300;
+    font-size: 16px;
+    max-width: 597px;
+    margin: 0 auto;
+    margin-bottom: 48px;
+
+}
+.hero-container {
+    margin: 0 auto;
+}
+.hero-button {
+    background: #1b414b;
+    border-radius: 15px;
+    padding: 16px 40px;
+    width: 179px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin: 0 auto;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 18px;
+}
+.backimage {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.fleet-section {
+    max-width: 1340px;
+    background-color: #fbfbfb;
+    margin: 0 auto;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+   
+}
+.fleet-container {
+
+}
+.fleet-text-container {
+   display: flex;
+}
+.from-text-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 404px;
+    margin-bottom: 100px;
+}
+.fleet-main-title {
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #1b414b;
+    font-weight: 500;
+    font-size: 48px;
+    max-width: 537px;
+    margin-right: 299px;
+    padding-left: 50px;
+}
+.fleet-title {
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #1b414b;
+    font-weight: 400;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+.fleet-text {
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #040306;
+    font-weight: 400;
+    font-size: 13px;
+}
+.yachts-menu  {
+    margin-top: 150px;
+}
+
+.yachts-menu-title {
+    line-height: 1;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 48px;
+    max-width: 714px;
+    margin: 0 auto;
+    margin-bottom: 75px;
+}
+.menu-container {
+    width: 1240px;
+    margin: 0 auto;
+}
+.yachts-list {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 50px;
+    
+}
+.yachts {
+    background-color: #fbfbfb;
+    width: 392px;
+    padding: 16px;
+    border-radius: 24px;
+    max-height: 508px;
+    
+}
+.yacht-image {
+    border-radius: 24px;
+    margin-bottom: 32px;
+}
+.yacht-list-title {
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+    color: #1b414b;
+    font-weight: 500;
+    font-size: 16px;
+}
+.yacht-list-text {
+    line-height: 1.18;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #040306;
+    font-weight: 400;
+    font-size: 13px;
+    opacity: 0.4;
+}
+.yacht-title-wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 328px;
+    margin: 0 auto;
+    margin-bottom: 32px;
+}
+.yacht-list-wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 328px;
+    margin: 0 auto;
+    margin-bottom: 6px;
+}
+.yacht-text {
+    line-height: 1.18;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #040306;
+    font-weight: 400;
+    font-size: 14px;
+    opacity: 0.4;
+}
+.yacht-value {
+    line-height: 1.18;
+    letter-spacing: 0.03em;
+    color: #040306;
+    font-weight: 400;
+    font-size: 14px;
+}
+.rental-btn {
+    display: block;
+    margin: 0 auto;
+    border: 1px solid rgba(251, 251, 251, 0.35);
+    border-radius: 15px;
+    width: 179px;
+    height: 52px;
+    background-color: transparent;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 150px;
+}
+.Leisure-options {
+    padding-right: 50px;
+    padding-left: 50px;
+}
+.leisure-container {
+    max-width: 1340px;
+    display: flex;
+    gap: 32px;
+    margin: 0 auto;
+    margin-bottom: 134px;
+}
+.options {
+    background-color: #1b414b;
+    border-radius: 24px;
+    width: 768px;
+    height: 424px;
+    padding: 90px 50px;
+}
+.options-list {
+   display: flex;
+   flex-wrap: wrap;
+   row-gap: 44px;
+   column-gap: 32px;
+}
+.option-items {
+   flex-basis: calc((100% - 32px) / 2);
+}
+.option-number {
+    line-height: 1;
+    letter-spacing: -0.05em;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+.option-text {
+    opacity: 0.8;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    font-weight: 400;
+    font-size: 13px;
+    max-width: 238px;
+}
+.options-image {
+    border-radius: 24px;
+}
+.stroke-option {
+    background-color: rgba(251, 251, 251, 0.1);
+    border-radius: 18px;
+    width: 318px;
+    height: 2px;
+    margin-bottom: 18px;
+}
+.rent {
+    padding-left: 68px;
+    padding-right: 100px;
+}
+.rent-yacht {
+   display: flex;
+   gap: 32px;
+   max-width: 1340px;
+   margin: 0 auto;
+}
+.rent-image {
+    border-radius: 24px;
+}
+.rent-title {
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 48px;
+    margin-bottom: 50px;
+}
+.rent-form {
+    width: 472px;
+}
+.form-container {
+
+}
+.form-input {
+    background-color: transparent;
+    border: 1px solid rgba(251, 251, 251, 0.2);
+    border-radius: 12px;
+    width: 100%;
+    height: 54px;
+    margin-bottom: 18px;
+    padding: 18px;
+}
+.form-btn {
+    display: block;
+    background-color: #1b414b;
+    border-radius: 15px;
+    padding: 18px 75px;
+    width: 194px;
+    height: 56px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: #fbfbfb;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.textarea-form {
+    margin-bottom: 50px;
+    background-color: transparent;
+    width: 100%;
+    height: 116px;
+    resize: none;
+    border: 1px solid rgba(251, 251, 251, 0.2);
+    border-radius: 12px;
+    padding: 18px;
+}

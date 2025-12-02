@@ -4,142 +4,272 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YachtJet</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+        integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="./index.html">YachtJet</a>
-            <ul>
-                <li><a href="">About</a></li>
-                <li><a href="">Yachts</a></li>
-                <li><a href="">Reviews</a></li>
+    <div class="hero-image"></div>
+    <header class="page-header">
+        <div class="container">
+            <nav class="header-page-nav">
+                <a class="page-header-logo" href="./index.html">YachtJet</a>
+                <ul class="header-page-nav-list">
+                    <li class="nav-list-item">
+                        <a class="nav-list-link current" href="./index.html">About</a></li>
+                    <li class="nav-list-item">
+                        <a class="nav-list-link" href="">Yachts</a></li>
+                    <li class="nav-list-item">
+                        <a class="nav-list-link" href="">Reviews</a></li>
+                </ul>
+            </nav>
+            <ul class="page-header-social-list">
+                <li class="social-list-item">
+                    <a class="social-link" href="https://www.instagram.com/"
+                    target="_blank">
+                <svg class="icon" width="19" height="19">
+                  <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                </svg>
+                </a>
+                </li>
+                <li class="social-list-item">
+                    <a class="social-link" href="https://www.youtube.com/"
+                    target="_blank">
+                    <svg class="icon" width="19" height="19">
+                      <use href="./images/symbol-defs.svg#icon-youtube"></use>
+                    </svg>
+                </a>
+                </li>
+                <li class="social-list-item">
+                    <a class="social-link" href="https://www.facebook.com/"
+                    target="_blank">
+                    <svg class="icon" width="19" height="19">
+                      <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                </a>
+                </li>
             </ul>
-        </nav>
-        <ul>
-            <li><a href="https://www.instagram.com/"
-                target="_blank">instagram</a>
-            </li>
-            <li><a href="https://www.youtube.com/"
-                target="_blank">youtube</a>
-            </li>
-            <li><a href="https://www.facebook.com/"
-                target="_blank">facebook</a>
-            </li>
-        </ul>
+        </div>
 
     </header>
     <main>
-        <section>
-            <h1>Explore the High Seas with Our Luxury Yacht Rentals</h1>
-            <p>
-                Experience the freedom and luxury of yachting on the open seas. Choose from our top-of-the-line yachts and embark on an
-            unforgettable journey surrounded by breathtaking views and state-of-the-art amenities.
-            </p>
-            <button type="button">Yacht rental</button>
+        <section class="page-hero">
+            <div class="container hero-container">
+                <h1 class="hero-title">Explore the High Seas with Our Luxury Yacht Rentals</h1>
+                <p class="hero-text">
+                    Experience the freedom and luxury of yachting on the open seas. Choose from our top-of-the-line yachts and embark on an
+                unforgettable journey surrounded by breathtaking views and state-of-the-art amenities.
+                </p>
+                <button class="hero-button" type="button">Yacht rental</button>
+            </div>
 
         </section>
-        <section>
-            <h2>YachtJet fleet is here to take you on the ultimate adventure</h2>
-            <h3>
-                From spacious decks to state-of-the-art technology, our yachts are designed to provide the perfect blend of luxury and
-            functionality.
-           </h3>
-            <p>Take a look at our selection below and choose the yacht that matches your needs and preferences.No matter which yacht
-            you choose, our experienced crew will ensure that your journey is smooth and enjoyable. Book now and get ready for an
-            unforgettable adventure on the high seas.
-           </p>
-            <img src="./images/img1.png" alt="yacht" width="1340" />
+        <section class="fleet-section">
+            <div class="fleet-container">
+                <div class="fleet-text-container">
+                    <h2 class="fleet-main-title">YachtJet fleet is here to take you on the ultimate adventure</h2>
+                    
+                        <div class="from-text-container">
+                            <h3 class="fleet-title">
+                                From spacious decks to state-of-the-art technology, our yachts are designed to provide the perfect blend of luxury and
+                            functionality.
+                                       </h3>
+                            <p class="fleet-text">Take a look at our selection below and choose the yacht that matches your needs and preferences.No matter which yacht
+                            you choose, our experienced crew will ensure that your journey is smooth and enjoyable. Book now and get ready for an
+                            unforgettable adventure on the high seas.
+                                       </p>
+                        </div>
+                </div>
+                <img class="fleet-main-image" src="./images/img1.png" alt="yacht" width="1340" />
+            </div>
         </section>
-<section>
-    <h2>Choose your dream yacht and sail away into the sunset</h2>
-    <ul>
-        <li>
-            <img src="./images/imgyaht1.png" alt="Arrow" width="360">
-            <h3>Arrow</h3>
-            <p>Luxury yachts</p>
-            <ul>
-                <li>
-                    <p>length</p>
-                    <p>48m(155ft)</p>
-                </li>
-                <li>
-                    <p>builder</p>
-                    <p>Admiral</p>
-                </li>
-                <li>
-                    <p>built</p>
-                    <p>2021</p>
-                </li>
-                <li>
-                    <p>guests</p>
-                    <p>11 in 5 cabins</p>
-                </li>
-                <li>
-                    <p>price</p>
-                    <p>€33,500,000</p>
-                </li>
-            </ul>
+<section class="yachts-menu">
+    <h2 class="yachts-menu-title">Choose your dream yacht and sail away into the sunset</h2>
+    <div class="menu-container">
+        <ul class="yachts-list">
+            <li class="yachts">
+                <img class="yacht-image" src="./images/imgyaht1.png" alt="Arrow" width="360">
+                <div class="yacht-title-wrapper">
+                    <h3 class="yacht-list-title">Arrow</h3>
+                    <p class="yacht-list-text">Luxury yachts</p>
+                </div>
+                <ul>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">length</p>
+                            <p class="yacht-value">48m(155ft)</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">builder</p>
+                            <p class="yacht-value">Admiral</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">built</p>
+                            <p class="yacht-value">2021</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">guests</p>
+                            <p class="yacht-value">11 in 5 cabins</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">price</p>
+                            <p class="yacht-value">€33,500,000</p>
+                        </div>
+                    </li>
+                </ul>
         
-        </li>
-        <li>
-            <img src="./images/imgyahn2.png" alt="Benetti oasis 40m bo122" width="360">
-            <h3>Benetti</h3>
-            <p>Luxury yachts</p>
-            <ul>
-                <li>
-                    <p>length</p>
-                    <p>41m (133ft)</p>
-                </li>
-                <li>
-                    <p>shipyard</p>
-                    <p>Benetti</p>
-                </li>
-                <li>
-                    <p>built</p>
-                    <p>2025</p>
-                </li>
-                <li>
-                    <p>guests</p>
-                    <p>10 in 5 cabins</p>
-                </li>
-                <li>
-                    <p>price</p>
-                    <p>€23,210,000</p>
-                </li>
-            </ul>
-            
-        </li>
-        <li>
-            <img src="./images/imgyaht3.png" alt="Belle Anna" width="360">
-            <h3>Belle Anna</h3>
-            <p>Luxury yachts</p>
-            <ul>
-                <li>
-                    <p>length</p>
-                    <p>50m(155ft)</p>
-                </li>
-                <li>
-                    <p>shipyard</p>
-                    <p>isa</p>
-                </li>
-                <li>
-                    <p>built</p>
-                    <p>2012</p>
-                </li>
-                <li>
-                    <p>guests</p>
-                    <p>12 in 6 cabins</p>
-                </li>
-                <li>
-                    <p>price</p>
-                    <p>€21,000,000</p>
-                </li>
-            </ul>
-            <button type="button">Yacht rental</button>
-        </li>
-    </ul>
+            </li>
+            <li class="yachts">
+                <img class="yacht-image" src="./images/imgyahn2.png" alt="Benetti oasis 40m bo122" width="360">
+                <div class="yacht-title-wrapper">
+                    <h3 class="yacht-list-title">Benetti</h3>
+                    <p class="yacht-list-text">Luxury yachts</p>
+                </div>
+                <ul>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">length</p>
+                            <p class="yacht-value">41m (133ft)</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">shipyard</p>
+                            <p class="yacht-value">Benetti</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">built</p>
+                            <p class="yacht-value">2025</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">guests</p>
+                            <p class="yacht-value">10 in 5 cabins</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">price</p>
+                            <p class="yacht-value">€23,210,000</p>
+                        </div>
+                    </li>
+                </ul>
+        
+            </li>
+            <li class="yachts">
+                <img class="yacht-image" src="./images/imgyaht3.png" alt="Belle Anna" width="360">
+                <div class="yacht-title-wrapper">
+                    <h3 class="yacht-list-title">Belle Anna</h3>
+                    <p class="yacht-list-text">Luxury yachts</p>
+                </div>
+                <ul>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">length</p>
+                            <p class="yacht-value">50m(155ft)</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">shipyard</p>
+                            <p class="yacht-value">isa</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">built</p>
+                            <p class="yacht-value">2012</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">guests</p>
+                            <p class="yacht-value">12 in 6 cabins</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="yacht-list-wrapper">
+                            <p class="yacht-text">price</p>
+                            <p class="yacht-value">€21,000,000</p>
+                        </div>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <button class="rental-btn" type="submit">Yacht rental</button>
+    </div>
 </section>
-
+<section class="leisure-options">
+    <div class="leisure-container">
+        <div class="options">
+          <ul class="options-list">
+        <li class="option-items">
+           <p class="option-number">01</p>
+           <p class="stroke-option"></p>
+           <p class="option-text">Swimming and water sports: try your hand at water skiing</p>
+        </li>
+        <li class="option-items">
+           <p class="option-number">02</p>
+           <p class="stroke-option"></p>
+           <p class="option-text">Fishing: try to catch your own dinner</p>
+        </li>
+        <li class="option-items">
+           <p class="option-number">03</p>
+           <p class="stroke-option"></p>
+           <p class="option-text">Sightseeing tours: take a shore or island tour, enjoy the views and sunsets from the water
+           </p>
+        </li>
+        <li class="option-items">
+           <p class="option-number">04</p>
+           <p class="stroke-option"></p>
+           <p class="option-text">Rest and relaxation: read a book or listen to music while enjoying the outdoor atmosphere.
+           </p>
+        </li>
+          </ul>
+        </div>
+        <img class="options-image" src="./images/img2.jpg" width="540" height="424px">
+    </div>
+</section>
+<section class="rent">
+    <div class="rent-yacht">
+        <img class="rent-image" src="./images/img3.png" width="768" height="536">
+         <div class="form-container">
+             <h3 class="rent-title">Rent a yacht now</h3>
+                     <form class="rent-form">
+                <label class="label-form">
+                    <input class="form-input" type="text" name="username" placeholder="Full Name">
+                </label>
+                <label class="label-form">
+                    <input class="form-input" type="email" name="userenail" placeholder="Email">
+                </label>
+                <label class="label-form">
+                    <input class="form-input" type="tel" name="usertel" placeholder="Phone number">
+                </label>
+                <label class="textarea-label">
+                <textarea class="textarea-form" name="comment" placeholder="Comment">
+                
+                </textarea>
+                </label>
+                <button type="submit" class="form-btn">Send</button>
+                     </form>
+         </div>
+    </div>
+</section>
     </main>
     <footer></footer>
 </body>
